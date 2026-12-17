@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="386" viewBox="0 0 840 193" role="img">
+<title>Recovery replay</title>
+<rect x="0" y="0" width="840" height="193" fill="#081638" rx="12"/>
+<rect x="1" y="1" width="838" height="191" fill="none" stroke="#433d85" stroke-width="1" rx="12"/>
+<text x="24" y="33" font-size="20" font-weight="600" fill="#ecf1fa" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="start">Recovery replay</text>
+<text x="815" y="33" font-size="14" font-weight="600" fill="#bfcae3" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="end">Selected events in order</text>
+<rect x="74" y="88" width="691" height="2" fill="#766ba8"/>
+<text x="78" y="68" font-size="15" font-weight="600" fill="#bfcae3" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">0.14 s</text>
+<path fill="#081638" d="M76 80h5v1h-5zM73 81h11v1h-11zM72 82h13v1h-13zM71 83h15v1h-15zM70 84h17v1h-17zM70 85h17v1h-17zM69 86h19v1h-19zM69 87h19v1h-19zM69 88h19v1h-19zM69 89h19v1h-19zM69 90h19v1h-19zM69 91h19v1h-19zM69 92h19v1h-19zM70 93h17v1h-17zM70 94h17v1h-17zM71 95h15v1h-15zM72 96h13v1h-13zM73 97h11v1h-11zM76 98h5v1h-5z"/>
+<path fill="#8ef2d2" d="M76 83h5v1h-5zM74 84h9v1h-9zM73 85h11v1h-11zM73 86h11v1h-11zM72 87h13v1h-13zM72 88h13v1h-13zM72 89h13v1h-13zM72 90h13v1h-13zM72 91h13v1h-13zM73 92h11v1h-11zM73 93h11v1h-11zM74 94h9v1h-9zM76 95h5v1h-5z"/>
+<path fill="#081638" d="M77 86h3v1h-3zM76 87h5v1h-5zM75 88h7v1h-7zM75 89h7v1h-7zM75 90h7v1h-7zM76 91h5v1h-5zM77 92h3v1h-3z"/>
+<rect x="23" y="112" width="110" height="30" fill="#144146" rx="5"/>
+<text x="78" y="133" font-size="16" font-weight="700" fill="#8ef2d2" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">READY</text>
+<text x="78" y="168" font-size="15" font-weight="600" fill="#ecf0ff" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">Fresh data</text>
+<text x="215" y="68" font-size="15" font-weight="600" fill="#bfcae3" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">0.94 s</text>
+<path fill="#081638" d="M213 80h5v1h-5zM210 81h11v1h-11zM209 82h13v1h-13zM208 83h15v1h-15zM207 84h17v1h-17zM207 85h17v1h-17zM206 86h19v1h-19zM206 87h19v1h-19zM206 88h19v1h-19zM206 89h19v1h-19zM206 90h19v1h-19zM206 91h19v1h-19zM206 92h19v1h-19zM207 93h17v1h-17zM207 94h17v1h-17zM208 95h15v1h-15zM209 96h13v1h-13zM210 97h11v1h-11zM213 98h5v1h-5z"/>
+<path fill="#ffcd91" d="M213 83h5v1h-5zM211 84h9v1h-9zM210 85h11v1h-11zM210 86h11v1h-11zM209 87h13v1h-13zM209 88h13v1h-13zM209 89h13v1h-13zM209 90h13v1h-13zM209 91h13v1h-13zM210 92h11v1h-11zM210 93h11v1h-11zM211 94h9v1h-9zM213 95h5v1h-5z"/>
+<path fill="#081638" d="M214 86h3v1h-3zM213 87h5v1h-5zM212 88h7v1h-7zM212 89h7v1h-7zM212 90h7v1h-7zM213 91h5v1h-5zM214 92h3v1h-3z"/>
+<rect x="160" y="112" width="110" height="30" fill="#472d46" rx="5"/>
+<text x="215" y="133" font-size="16" font-weight="700" fill="#ffcd91" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">WAIT</text>
+<text x="215" y="168" font-size="15" font-weight="600" fill="#ecf0ff" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">Scan stalled</text>
+<text x="352" y="68" font-size="15" font-weight="600" fill="#bfcae3" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">0.96 s</text>
+<path fill="#081638" d="M350 80h5v1h-5zM347 81h11v1h-11zM346 82h13v1h-13zM345 83h15v1h-15zM344 84h17v1h-17zM344 85h17v1h-17zM343 86h19v1h-19zM343 87h19v1h-19zM343 88h19v1h-19zM343 89h19v1h-19zM343 90h19v1h-19zM343 91h19v1h-19zM343 92h19v1h-19zM344 93h17v1h-17zM344 94h17v1h-17zM345 95h15v1h-15zM346 96h13v1h-13zM347 97h11v1h-11zM350 98h5v1h-5z"/>
+<path fill="#ffcd91" d="M350 83h5v1h-5zM348 84h9v1h-9zM347 85h11v1h-11zM347 86h11v1h-11zM346 87h13v1h-13zM346 88h13v1h-13zM346 89h13v1h-13zM346 90h13v1h-13zM346 91h13v1h-13zM347 92h11v1h-11zM347 93h11v1h-11zM348 94h9v1h-9zM350 95h5v1h-5z"/>
+<path fill="#081638" d="M351 86h3v1h-3zM350 87h5v1h-5zM349 88h7v1h-7zM349 89h7v1h-7zM349 90h7v1h-7zM350 91h5v1h-5zM351 92h3v1h-3z"/>
+<rect x="297" y="112" width="110" height="30" fill="#472d46" rx="5"/>
+<text x="352" y="133" font-size="16" font-weight="700" fill="#ffcd91" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">WAIT</text>
+<text x="352" y="168" font-size="15" font-weight="600" fill="#ecf0ff" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">Coasting</text>
+<text x="489" y="68" font-size="15" font-weight="600" fill="#bfcae3" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">1.10 s</text>
+<path fill="#081638" d="M487 80h5v1h-5zM484 81h11v1h-11zM483 82h13v1h-13zM482 83h15v1h-15zM481 84h17v1h-17zM481 85h17v1h-17zM480 86h19v1h-19zM480 87h19v1h-19zM480 88h19v1h-19zM480 89h19v1h-19zM480 90h19v1h-19zM480 91h19v1h-19zM480 92h19v1h-19zM481 93h17v1h-17zM481 94h17v1h-17zM482 95h15v1h-15zM483 96h13v1h-13zM484 97h11v1h-11zM487 98h5v1h-5z"/>
+<path fill="#8ef2d2" d="M487 83h5v1h-5zM485 84h9v1h-9zM484 85h11v1h-11zM484 86h11v1h-11zM483 87h13v1h-13zM483 88h13v1h-13zM483 89h13v1h-13zM483 90h13v1h-13zM483 91h13v1h-13zM484 92h11v1h-11zM484 93h11v1h-11zM485 94h9v1h-9zM487 95h5v1h-5z"/>
+<path fill="#081638" d="M488 86h3v1h-3zM487 87h5v1h-5zM486 88h7v1h-7zM486 89h7v1h-7zM486 90h7v1h-7zM487 91h5v1h-5zM488 92h3v1h-3z"/>
+<rect x="434" y="112" width="110" height="30" fill="#144146" rx="5"/>
+<text x="489" y="133" font-size="16" font-weight="700" fill="#8ef2d2" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">READY</text>
+<text x="489" y="168" font-size="15" font-weight="600" fill="#ecf0ff" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">Recovered</text>
+<text x="626" y="68" font-size="15" font-weight="600" fill="#bfcae3" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">1.12 s</text>
+<path fill="#081638" d="M624 80h5v1h-5zM621 81h11v1h-11zM620 82h13v1h-13zM619 83h15v1h-15zM618 84h17v1h-17zM618 85h17v1h-17zM617 86h19v1h-19zM617 87h19v1h-19zM617 88h19v1h-19zM617 89h19v1h-19zM617 90h19v1h-19zM617 91h19v1h-19zM617 92h19v1h-19zM618 93h17v1h-17zM618 94h17v1h-17zM619 95h15v1h-15zM620 96h13v1h-13zM621 97h11v1h-11zM624 98h5v1h-5z"/>
+<path fill="#ffcd91" d="M624 83h5v1h-5zM622 84h9v1h-9zM621 85h11v1h-11zM621 86h11v1h-11zM620 87h13v1h-13zM620 88h13v1h-13zM620 89h13v1h-13zM620 90h13v1h-13zM620 91h13v1h-13zM621 92h11v1h-11zM621 93h11v1h-11zM622 94h9v1h-9zM624 95h5v1h-5z"/>
+<path fill="#081638" d="M625 86h3v1h-3zM624 87h5v1h-5zM623 88h7v1h-7zM623 89h7v1h-7zM623 90h7v1h-7zM624 91h5v1h-5zM625 92h3v1h-3z"/>
+<rect x="571" y="112" width="110" height="30" fill="#472d46" rx="5"/>
+<text x="626" y="133" font-size="16" font-weight="700" fill="#ffcd91" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">WAIT</text>
+<text x="626" y="168" font-size="15" font-weight="600" fill="#ecf0ff" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">Clock step</text>
+<text x="763" y="68" font-size="15" font-weight="600" fill="#bfcae3" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">1.26 s</text>
+<path fill="#081638" d="M761 80h5v1h-5zM758 81h11v1h-11zM757 82h13v1h-13zM756 83h15v1h-15zM755 84h17v1h-17zM755 85h17v1h-17zM754 86h19v1h-19zM754 87h19v1h-19zM754 88h19v1h-19zM754 89h19v1h-19zM754 90h19v1h-19zM754 91h19v1h-19zM754 92h19v1h-19zM755 93h17v1h-17zM755 94h17v1h-17zM756 95h15v1h-15zM757 96h13v1h-13zM758 97h11v1h-11zM761 98h5v1h-5z"/>
+<path fill="#8ef2d2" d="M761 83h5v1h-5zM759 84h9v1h-9zM758 85h11v1h-11zM758 86h11v1h-11zM757 87h13v1h-13zM757 88h13v1h-13zM757 89h13v1h-13zM757 90h13v1h-13zM757 91h13v1h-13zM758 92h11v1h-11zM758 93h11v1h-11zM759 94h9v1h-9zM761 95h5v1h-5z"/>
+<path fill="#081638" d="M762 86h3v1h-3zM761 87h5v1h-5zM760 88h7v1h-7zM760 89h7v1h-7zM760 90h7v1h-7zM761 91h5v1h-5zM762 92h3v1h-3z"/>
+<rect x="708" y="112" width="110" height="30" fill="#144146" rx="5"/>
+<text x="763" y="133" font-size="16" font-weight="700" fill="#8ef2d2" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" text-anchor="middle">READY</text>
+<text x="763" y="168" font-size="15" font-weight="600" fill="#ecf0ff" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">Refreshed</text>
+</svg>

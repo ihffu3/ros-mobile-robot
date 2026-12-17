@@ -1,8 +1,14 @@
-# ROS 1 mobile robot · navigation diagnostics
+<img src="docs/visual/banner.svg" width="100%" alt="ROS 1 navigation diagnostics" />
 
-[中文](README_CN.md) · [Offline replay](demo.py) · [ROS subscriber](ros_monitor.py) · [MIT](LICENSE)
+<p align="center"><a href="README_CN.md">中文</a> &nbsp;·&nbsp; <a href="demo.py">Run the replay</a> &nbsp;·&nbsp; <a href="ros_monitor.py">ROS subscriber</a> &nbsp;·&nbsp; <a href="tests/">Tests</a> &nbsp;·&nbsp; <a href="LICENSE">MIT</a> &nbsp;·&nbsp; <a href="https://github.com/ihffu3">Yuchang Zhu</a></p>
+
+<h1 align="center">ROS 1 navigation diagnostics</h1>
+
+<p align="center"><strong>3 sensor streams</strong> · 23 offline tests · Read-only ROS 1 observer</p>
 
 A robot can keep receiving callbacks even when its sensor timestamps have stopped advancing. This project checks **both the arrival time and the source time** of laser, fused odometry and wheel odometry messages.
+
+<img src="docs/visual/replay.svg" width="100%" alt="Replay. Stale laser data and moving wheels delay recovery. A later clock step triggers a second wait." />
 
 I developed the ROS 1 Melodic competition system independently. This release extracts its navigation math and adapts the recovery logic into a read-only observer. It includes synthetic fixtures and an offline replay. It sends no motion commands.
 

@@ -1,8 +1,14 @@
-# ROS 1 无人车导航与传感器状态监测
+<img src="docs/visual/banner.svg" width="100%" alt="ROS 1 无人车导航监测" />
 
-[English](README.md) · [离线回放](demo.py) · [只读订阅节点](ros_monitor.py) · [MIT 许可证](LICENSE)
+<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="demo.py">离线回放</a> &nbsp;·&nbsp; <a href="ros_monitor.py">只读订阅节点</a> &nbsp;·&nbsp; <a href="tests/">测试用例</a> &nbsp;·&nbsp; <a href="LICENSE">MIT</a> &nbsp;·&nbsp; <a href="https://github.com/ihffu3">祝宇畅</a></p>
+
+<h1 align="center">ROS 1 无人车导航监测</h1>
+
+<p align="center"><strong>3 路传感器数据</strong>　·　23 项离线测试　·　ROS 1 只读监测</p>
 
 传感器回调持续触发时，消息也可能已经过期。程序同时检查激光雷达、融合里程计和轮速里程计的**接收时间与消息时间戳**，并在系统校时后丢弃旧数据。
+
+<img src="docs/visual/replay-cn.svg" width="100%" alt="激光断流后车轮仍在滑行，确认静止后才恢复。系统时钟回拨触发第二次等待。" />
 
 我独立完成了基于 ROS 1 Melodic 的无人车竞赛系统。这个仓库公开其中的导航计算、定位质量判断和时钟模块，并将异常恢复逻辑整理为只读监测程序。示例使用合成数据，程序不向底盘下发运动指令。
 
